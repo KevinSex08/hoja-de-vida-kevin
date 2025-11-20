@@ -1,38 +1,68 @@
-.App {
+.cv-container {
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+  background-color: #fff;
+  color: #333;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 40px;
+  line-height: 1.6;
+}
+
+header {
   text-align: center;
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+header h1 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 2.5rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+header h2 {
+  margin: 5px 0;
+  color: #7f8c8d;
+  font-weight: normal;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+section {
+  margin-bottom: 25px;
+}
+
+h3.section-title {
+  background-color: #ecf0f1;
+  padding: 10px;
+  border-left: 5px solid #3498db;
+  color: #2c3e50;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+}
+
+.job, .degree {
+  margin-bottom: 15px;
+}
+
+.job-header, .degree-header {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.skill-tag {
+  background-color: #3498db;
   color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.9rem;
 }
